@@ -6,9 +6,9 @@
 
 ## 線上示範
 
-GitHub Pages：
+Cloudflare Pages：
 
-https://fionviber.github.io/QRCode/
+https://xiaohammer-qrcode.pages.dev/
 
 ## 介面截圖
 
