@@ -6,9 +6,9 @@ A fully offline browser-based QR code generator and image decoder. It generates 
 
 ## Live Demo
 
-GitHub Pages:
+Cloudflare Pages:
 
-https://fionviber.github.io/QRCode/
+https://xiaohammer-qrcode.pages.dev/
 
 ## Screenshot
 
