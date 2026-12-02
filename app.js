@@ -451,7 +451,7 @@
   }
 
   function addRecord(records, text) {
-    const value = String(text || "").trim();
+    const value = String(text || "");
     if (!value) return;
     records.unshift({
       id: `${Date.now()}-${Math.random().toString(16).slice(2)}`,
@@ -547,9 +547,9 @@
   }
 
   async function generateQr() {
-    const text = els.textInput.value.trim();
+    const text = els.textInput.value;
     updateTextMeta();
-    if (!text) {
+    if (!text.trim()) {
       setQrEmpty();
       setStatus(els.generateStatus, "enterTextError", "error");
       showToast("enterTextErrorToast");
